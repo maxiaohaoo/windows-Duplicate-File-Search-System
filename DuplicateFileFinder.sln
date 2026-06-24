@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DuplicateFileFinder.Core", "src\DuplicateFileFinder.Core\DuplicateFileFinder.Core.csproj", "{2E11462B-8028-4EF2-9E46-547D4F22D02C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DuplicateFileFinder.Console", "src\DuplicateFileFinder.Console\DuplicateFileFinder.Console.csproj", "{E651B49D-B92F-4907-936B-D1A4598D2B8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DuplicateFileFinder.WinForms", "src\DuplicateFileFinder.WinForms\DuplicateFileFinder.WinForms.csproj", "{57C36510-693E-4A1F-A37D-D865A9C7E855F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DuplicateFileFinder.Tests", "tests\DuplicateFileFinder.Tests\DuplicateFileFinder.Tests.csproj", "{5375DB75-B1E4-4BAA-914A-8358D8035802}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestDataGenerator", "tests\DuplicateFileFinder.Tests\TestDataGenerator\TestDataGenerator.csproj", "{8CCD7D3B-9C45-419D-B395-71C356D4AB45}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2E11462B-8028-4EF2-9E46-547D4F22D02C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E11462B-8028-4EF2-9E46-547D4F22D02C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E11462B-8028-4EF2-9E46-547D4F22D02C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E11462B-8028-4EF2-9E46-547D4F22D02C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E651B49D-B92F-4907-936B-D1A4598D2B8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E651B49D-B92F-4907-936B-D1A4598D2B8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E651B49D-B92F-4907-936B-D1A4598D2B8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E651B49D-B92F-4907-936B-D1A4598D2B8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57C36510-693E-4A1F-A37D-D865A9C7E855F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57C36510-693E-4A1F-A37D-D865A9C7E855F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57C36510-693E-4A1F-A37D-D865A9C7E855F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57C36510-693E-4A1F-A37D-D865A9C7E855F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5375DB75-B1E4-4BAA-914A-8358D8035802}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5375DB75-B1E4-4BAA-914A-8358D8035802}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5375DB75-B1E4-4BAA-914A-8358D8035802}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5375DB75-B1E4-4BAA-914A-8358D8035802}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CCD7D3B-9C45-419D-B395-71C356D4AB45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CCD7D3B-9C45-419D-B395-71C356D4AB45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CCD7D3B-9C45-419D-B395-71C356D4AB45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CCD7D3B-9C45-419D-B395-71C356D4AB45}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
